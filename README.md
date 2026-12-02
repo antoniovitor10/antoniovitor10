@@ -32,6 +32,7 @@ Ferramentas que nascem de problema próprio e viram código aberto:
 - **[starter-headless-kit](https://github.com/antoniovitor10/starter-headless-kit)** — minha base de WordPress headless. Plugin que vira fundação de todo site Next.js que entrego, consumido como submódulo. É o que me deixa rápido.
 - **[painel-multi-agents](https://github.com/antoniovitor10/painel-multi-agents)** — cockpit local pra rodar e acompanhar vários agentes de IA codando em projetos paralelos, com terminal vivo por projeto.
 - **[runrun-companion](https://github.com/antoniovitor10/runrun-companion)** — app desktop nativo que me avisa de tarefas do Runrun.it sem abrir o navegador.
+- **[Zerou](https://zerou.nordevs.com.br)**: jogo de cálculo mental para adolescentes. Instala no celular, funciona offline e tem ranking por turma e duelo online com rating Elo. JavaScript sem framework e uma API em PHP com SQLite.
 - **[bot-financas](https://github.com/antoniovitor10/bot-financas)** — bot de Telegram que lê meus lançamentos e registra no Organizze, com confirmação antes de gravar.
 
 ---
